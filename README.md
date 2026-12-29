@@ -15,9 +15,7 @@ UniLaunch
 [![Security Rating](https://sonarcloud.io/api/project_badges/measure?project=timo-reymann_UniLaunch&metric=security_rating)](https://sonarcloud.io/summary/new_code?id=timo-reymann_UniLaunch)
 [![Bugs](https://sonarcloud.io/api/project_badges/measure?project=timo-reymann_UniLaunch&metric=bugs)](https://sonarcloud.io/summary/new_code?id=timo-reymann_UniLaunch)
 
-<p align="center">
-    Advanced universal autostart tool for use on Linux, MacOS and Windows.
-</p>
+Advanced universal autostart tool for use on Linux, MacOS and Windows.
 
 ## Background
 
