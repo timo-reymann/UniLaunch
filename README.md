@@ -1,5 +1,6 @@
 UniLaunch
 ===
+[![Standard Readme Style](https://img.shields.io/badge/readme%20style-standard-brightgreen.svg?style=flat-square)](https://github.com/RichardLitt/standard-readme)
 [![LICENSE](https://img.shields.io/github/license/timo-reymann/UniLaunch)](https://github.com/timo-reymann/UniLaunch/blob/main/LICENSE)
 [![CircleCI](https://circleci.com/gh/timo-reymann/UniLaunch.svg?style=shield)](https://app.circleci.com/pipelines/github/timo-reymann/UniLaunch)
 [![GitHub Release](https://img.shields.io/github/v/tag/timo-reymann/UniLaunch?label=version)](https://github.com/timo-reymann/UniLaunch/releases)
@@ -15,27 +16,21 @@ UniLaunch
     Advanced universal autostart tool for use on Linux, MacOS and Windows.
 </p>
 
-## Features
 
-- Support for all major platforms
-- Multiple configuration file formats available
-- Customizable autostart functionality
-- Reusable rule sets
-- dotfile-compatible configuration file location
+## Background
 
-### UI Sneak Peek
+I use my devices very differently based on the time I start or login to my machines. While for work I need other
+programs than for a gaming or programming sessions. Starting these up every day in the same rhythm is annoying and costs
+unnecessary time. This comes especially handy when you use a corporate device with an according policy also for private
+use.
 
-The previews use demo data and cycle through Targets, Rulesets, and Entries in both themes:
+As I imagine other users have the same problem I decided to build this wonderful project as Open Source.
 
-| ![UniLaunch editor in dark theme with demo targets, rulesets, and entries](.github/images/dark_screens.gif) | ![UniLaunch editor in light theme with demo targets, rulesets, and entries](.github/images/light_screens.gif) |
-|:------------------------------------:|:-------------------------------------:|
-|               **Dark**               |               **Light**               |
+## Install
 
-## Requirements
+### Requirements
 
 - Windows, MacOS or Linux
-
-## Installation
 
 For all installation methods please execute UniLaunch once to make sure it registers itself to the autostart.
 
@@ -375,26 +370,21 @@ the startup of applications does not succeed.
 5. `$HOME`/.config/uniLaunch.json
 6. `$HOME`/.config/uniLaunch.macos.json
 
-## Motivation
+## Features
 
-I use my devices very differently based on the time I start or login to my machines. While for work I need other
-programs than for a gaming or programming sessions. Starting these up every day in the same rhythm is annoying and costs
-unnecessary time. This comes especially handy when you use a corporate device with an according policy also for private
-use.
+- Support for all major platforms
+- Multiple configuration file formats available
+- Customizable autostart functionality
+- Reusable rule sets
+- dotfile-compatible configuration file location
 
-As I imagine other users have the same problem I decided to build this wonderful project as Open Source.
+### UI Sneak Peek
 
-## Contributing
+The previews use demo data and cycle through Targets, Rulesets, and Entries in both themes:
 
-I love your input! I want to make contributing to this project as easy and transparent as possible, whether it's:
-
-- Reporting a bug
-- Discussing the current state of the configuration
-- Submitting a fix
-- Proposing new features
-- Becoming a maintainer
-
-To get started please read the [Contribution Guidelines](./CONTRIBUTING.md).
+| ![UniLaunch editor in dark theme with demo targets, rulesets, and entries](.github/images/dark_screens.gif) | ![UniLaunch editor in light theme with demo targets, rulesets, and entries](.github/images/light_screens.gif) |
+|:------------------------------------:|:-------------------------------------:|
+|               **Dark**               |               **Light**               |
 
 ## Development
 
@@ -446,3 +436,19 @@ make {linux|windows|macos}-build
 ### Alternatives
 
 - Manual autostart and scripts for each platform (script-based; etc.)
+
+## Contributing
+
+I love your input! I want to make contributing to this project as easy and transparent as possible, whether it's:
+
+- Reporting a bug
+- Discussing the current state of the configuration
+- Submitting a fix
+- Proposing new features
+- Becoming a maintainer
+
+To get started please read the [Contribution Guidelines](./CONTRIBUTING.md).
+
+## License
+
+This project is licensed under the terms of the [LICENSE](./LICENSE) file.
