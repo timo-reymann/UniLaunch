@@ -1,5 +1,10 @@
 UniLaunch
 ===
+
+<p align="center">
+	<img width="300" src="./Resources/logo-1024x.png">
+</p>
+
 [![Standard Readme Style](https://img.shields.io/badge/readme%20style-standard-brightgreen.svg?style=flat-square)](https://github.com/RichardLitt/standard-readme)
 [![LICENSE](https://img.shields.io/github/license/timo-reymann/UniLaunch)](https://github.com/timo-reymann/UniLaunch/blob/main/LICENSE)
 [![CircleCI](https://circleci.com/gh/timo-reymann/UniLaunch.svg?style=shield)](https://app.circleci.com/pipelines/github/timo-reymann/UniLaunch)
@@ -11,11 +16,8 @@ UniLaunch
 [![Bugs](https://sonarcloud.io/api/project_badges/measure?project=timo-reymann_UniLaunch&metric=bugs)](https://sonarcloud.io/summary/new_code?id=timo-reymann_UniLaunch)
 
 <p align="center">
-	<img width="300" src="./Resources/logo-1024x.png">
-    <br />
     Advanced universal autostart tool for use on Linux, MacOS and Windows.
 </p>
-
 
 ## Background
 
